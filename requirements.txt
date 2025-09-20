@@ -1,9 +1,15 @@
-matplotlib>=3.7.1
-numpy>=1.24.2
+# Core data science packages
+numpy>=1.24.0
 pandas>=2.0.0
+
+# Machine learning packages
 scikit-learn>=1.2.2
-seaborn>=0.12.2
 xgboost>=1.7.5
+
+# Visualization packages
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Jupyter environment
 jupyter>=1.0.0
-notebook>=6.5.0
 ipykernel>=6.0.0
